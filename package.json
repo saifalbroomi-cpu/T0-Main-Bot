@@ -1,0 +1,22 @@
+{
+  "name": "t0-bot",
+  "version": "2.0.0",
+  "description": "T-0 Premium Discord Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node apps/bot-main/index.js",
+    "start:main": "node apps/bot-main/index.js",
+    "start:admin": "node apps/bot-admin/index.js",
+    "start:legacy": "node index.js",
+    "reset:economy": "node scripts/resetEconomyState.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.24.0",
+    "@napi-rs/canvas": "^0.1.80",
+    "discord.js": "^14.15.0",
+    "dotenv": "^16.4.5",
+    "jimp": "^0.22.12",
+    "mongoose": "^8.4.0",
+    "uuid": "^9.0.0"
+  }
+}
